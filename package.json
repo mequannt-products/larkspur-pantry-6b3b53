@@ -1,0 +1,11 @@
+{
+  "name": "larkspur-pantry-6b3b53",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}
